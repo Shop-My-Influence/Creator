@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMI × Cdiscount · Noël</title>
+<meta name="claude:search" content="Page de sélection co-brandée Shop My Influence × Cdiscount pour les influenceurs : codes promo de Noël à copier, offres du moment et top produits par catégorie avec liens vers chaque produit. Style ticket cadeau violet, orange et lila, grille de cartes produits avec prix et réductions. Équivalent d'une newsletter ou d'un kit média partenaire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festive, direct, brief, written for creators who want to post quickly.
+   IDEA: a Christmas gift tag. The main code is a tag tied with string, and the offers are tear-off coupons.
+   PICTURE: a large gift tag holding code 10DES129, with perforations, an eyelet and a countdown.
+   COLOUR and TYPE: SMI palette leads (Neon Indigo, Ultra Violet, Carotte, Lila, Noir bleuté), Cdiscount blue as support. Titles in Creata (SMI chart), falling back to Karla 800. Body in Karla.
+   LAYOUT: blue band with tag, then the coupons, then a sticky category nav and the product grids. Stacks on mobile. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d142c);--ink:light-dark(#0d142c,#f1edfd);--mute:light-dark(#5b5f78,#b4b0d4);--blue:#3732ff;--indigo:#7b59f5;--violet:#b81ccb;--carotte:#ff7131;--lila:#cfc2f7;--beige:#fcd8be;--soft:light-dark(#f1edfd,#151c3a);--red:#ff7131;--card:light-dark(#f1edfd,#1b2347);--line:light-dark(#d9cff9,#2c3463)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:Creata,Karla,system-ui,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:#0d142c;color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -60px -10%;height:120px;background:radial-gradient(circle at 10px 10px,rgba(255,255,255,.12) 2px,transparent 2.5px) 0 0/22px 22px}
+.lock{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:800;font-size:15px}
+.lock .x{opacity:.7;font-weight:500}.lock .pill{background:#fff;color:var(--blue);border-radius:6px;padding:3px 9px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(24px,4vw,44px);position:relative;z-index:1}
+.hero h1{font-size:clamp(34px,5vw,52px)}.hero h1 em{font-style:normal;color:var(--beige)}
+.lede{font-size:17px;max-width:56ch;margin:16px 0 0;color:#d6daea}
+.tagw{position:relative;padding:34px 0 10px 0;display:flex;justify-content:center}
+.string{position:absolute;top:0;left:50%;width:2px;height:58px;background:#fff;opacity:.85;transform:rotate(-14deg);transform-origin:top}
+.tag{position:relative;background:#fff;color:#0d1838;width:min(100%,430px);border-radius:22px 22px 22px 22px;padding:44px 28px 24px;box-shadow:0 18px 0 -6px rgba(0,0,0,.18),0 26px 50px rgba(0,0,0,.25);transform:rotate(-2.5deg)}
+.tag::before{content:"";position:absolute;top:14px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #e8e8ff}
+.tag{border-bottom:10px solid var(--carotte)}
+.tag .k{font-size:14px;font-weight:700;color:#e2541a}
+.tag .big{font-size:clamp(40px,6vw,58px);margin:6px 0 4px;color:var(--blue)}
+.tag .cond{font-size:17px;font-weight:700}
+.tier{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;align-items:center}
+.tier .big{grid-row:span 2;margin:0!important;font-size:clamp(40px,5vw,54px)!important}
+.tier .code{justify-self:start}
+.tag .perf{margin:14px -28px}
+.perf{border-top:2px dashed #d6daea;margin:18px -28px 16px}
+.trow{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.code{display:inline-flex;align-items:center;gap:10px;background:#0d1838;color:#fff;border:0;border-radius:12px;padding:10px 14px;min-height:44px;font-weight:800;font-size:18px;letter-spacing:.02em}
+.code small{font-weight:500;font-size:13px;opacity:.75;letter-spacing:0}
+.code.ok{background:#17803d}
+.cd{font-size:14px;color:#5a6482}.cd b{color:#0d1838;font-size:16px}
+.rules{font-size:13px;color:#5a6482;margin-top:10px}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.tag{transform:none}}
+</style>
+<header class="hero band">
+ <div class="wrap">
+  <div class="lock"><span>Shop My Influence</span><span class="x">×</span><span class="pill">Cdiscount</span></div>
+  <div class="hgrid">
+   <div>
+    <h1>Le kit de Noël Cdiscount : <em>codes promo et top produits</em></h1>
+    <p class="lede">Cadeau du French Père Noël : le bon de réduction tout site revient avec deux paliers, prévus jusqu'à la fin de la semaine. Retrouvez sur cette page tous les codes à partager et les meilleures ventes du moment, rangées par catégorie.</p>
+   </div>
+   <div class="tagw">
+    <span class="string" aria-hidden="true"></span>
+    <div class="tag">
+     <div class="k">Cadeau du French Père Noël · 2 paliers sur tout le site</div>
+     <div class="tier"><div class="big disp">-10€</div><div class="cond">dès 129€ d'achat</div><button class="code" data-code="10DES129" aria-label="Copier le code 10DES129">10DES129 <small>Copier</small></button></div>
+     <div class="perf"></div>
+     <div class="tier"><div class="big disp">-25€</div><div class="cond">dès 299€ d'achat</div><button class="code" data-code="25DES299" aria-label="Copier le code 25DES299">25DES299 <small>Copier</small></button></div>
+     <div class="perf"></div>
+     <div class="cd" id="cd">Prévus jusqu'à la fin de la semaine</div>
+     <div class="rules"><a href="https://www.cdiscount.com/odr/ImagesOK/CommercialOffer/conditions_71401202612091122197846.pdf" style="color:inherit">Règlement et produits exclus</a> · <a href="https://www.cdiscount.com/" style="color:inherit">Aller sur Cdiscount ›</a></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.offers{background:var(--blue);color:#fff}.offers h2{font-size:clamp(28px,3.4vw,38px)}.sub{color:#dcdcff;margin:8px 0 22px;max-width:65ch}
+.offers .cp,.offers .alert{color:var(--ink)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cp{position:relative;background:var(--bg);border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;border-left:6px solid var(--indigo)}
+.cp:nth-child(4n+2){border-left-color:var(--carotte)}.cp:nth-child(4n+3){border-left-color:var(--violet)}.cp:nth-child(4n+4){border-left-color:var(--lila)}
+.cp::before,.cp::after{content:"";position:absolute;left:-11px;width:16px;height:16px;border-radius:50%;background:var(--blue)}
+.cp::before{top:-8px}.cp::after{bottom:-8px}
+.cp h3{font-size:19px}.cp .deal{font-weight:700;color:light-dark(#b81ccb,#e48af0)}
+.cp .when{font-size:14px;color:var(--mute);margin-top:auto}
+.cp .code{align-self:flex-start;font-size:16px;background:var(--indigo)}
+.cp .sel{font-weight:800;color:var(--ink);font-size:15px}.cp .sel:hover{color:var(--indigo)}
+.cp.over{opacity:.55}.cp.over .code{display:none}
+.alert{margin-top:18px;display:flex;gap:12px;align-items:flex-start;background:light-dark(#fcd8be,#3a2418);border-left:6px solid var(--carotte);border-radius:14px;padding:14px 16px}
+.alert b{color:inherit}
+</style>
+<section class="offers band" id="codes">
+ <div class="wrap">
+  <h2>Les offres du moment</h2>
+  <p class="sub">Un clic sur un code pour le copier. Les dates de fin sont indiquées sur chaque offre.</p>
+  <div class="cgrid" id="coupons"></div>
+  <div class="alert" role="note"><div><b>Le code du BR Switch 2 change : utilisez 20SWITCH449.</b> L'ancien code 20SWITCH n'est plus valable, pensez à mettre à jour vos contenus qui le mentionnent.</div></div>
+ </div>
+</section>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+.nav .scroll{display:flex;gap:8px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+.nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.nav a:hover{background:var(--blue);color:#fff}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<nav class="nav" aria-label="Catégories"><div class="scroll" id="nav"><a href="#codes">Codes promo</a></div></nav>
+
+<style>
+.cat{padding-top:clamp(28px,3.5vw,48px);padding-bottom:clamp(28px,3.5vw,48px)}
+.cat:nth-of-type(3n+2){background:var(--soft)}.cat:nth-of-type(3n){background:light-dark(#fff1e6,#231a26)}.cat:nth-of-type(3n+2) .pc,.cat:nth-of-type(3n) .pc{background:var(--bg)}
+.cat:nth-of-type(4n+2) .ch{border-color:var(--carotte)!important}.cat:nth-of-type(4n+3) .ch{border-color:var(--violet)!important}.cat:nth-of-type(4n+4) .ch{border-color:var(--blue)!important}
+.ch{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:4px solid var(--indigo);padding-bottom:10px;margin-bottom:16px}
+.ch h2{font-size:clamp(24px,3vw,32px)}.ch span{color:var(--mute);font-size:14px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.pc{background:var(--card);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;transition:transform .2s}
+.pc:hover{transform:translateY(-3px)}
+.bd{display:flex;gap:6px;flex-wrap:wrap;min-height:24px}
+.b{font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.b.t{background:var(--indigo);color:#fff}.b.r{background:var(--carotte);color:#0d142c}.b.m{background:var(--violet);color:#fff}
+.pc h3{font-family:Karla,system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.35}
+.pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:auto}
+.pr .p{font-family:Creata,Karla,sans-serif;font-weight:800;font-size:26px;white-space:nowrap}
+.pr s{color:var(--mute);white-space:nowrap}.pr .pct{color:light-dark(#b81ccb,#e48af0);font-weight:800;font-size:14px}
+.go{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:800}
+.go:hover{background:var(--red);color:#fff}
+</style>
+<main id="cats"></main>
+
+<style>
+.tips h2{font-size:clamp(26px,3vw,34px)}.tips .sub{color:var(--mute)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:520px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+.tp{background:var(--card);border-radius:16px;padding:18px;border-top:6px solid var(--indigo)}
+.tp:nth-child(2){border-top-color:var(--carotte)}.tp:nth-child(3){border-top-color:var(--violet)}
+.tp h3{font-size:clamp(17px,2vw,20px);margin-bottom:8px}.tp p{margin:0}
+</style>
+<section class="tips band" id="avant">
+ <div class="wrap">
+  <h2>Avant de publier</h2>
+  <p class="sub">3 points à ne pas oublier.</p>
+  <div class="tgrid">
+   <div class="tp"><h3>Partage ton lien affilié</h3><p>Pense à passer par ton application Shop My Influence pour générer tes liens.</p></div>
+   <div class="tp"><h3>Publie le plus tôt possible</h3><p>Pour permettre à ta communauté de profiter des offres avant qu’elles n’expirent.</p></div>
+   <div class="tp"><h3>Partage un maximum de liens</h3><p>Multiplie les liens affiliés pour générer plus de trafic et booster ton bonus.</p></div>
+  </div>
+ </div>
+</section>
+
+
+<style>
+footer{background:#0d142c;color:#cfc2f7;font-size:14px;border-top:8px solid var(--carotte)}
+footer .lock{color:#fff;margin-bottom:8px}
+footer .lock .pill{background:none;color:#fff;padding:0}
+</style>
+<footer class="band">
+ <div class="wrap">
+  <div class="lock"><span>Shop My Influence</span><span class="x">×</span><span class="pill">Cdiscount</span></div>
+  <p style="margin:0;max-width:70ch">Prix et disponibilités relevés le 8 décembre 2026, susceptibles d'évoluer. Vérifiez toujours le prix affiché sur Cdiscount avant de publier. L'abus d'alcool est dangereux pour la santé, à consommer avec modération. Une question ? Contactez votre interlocutrice Shop My Influence.</p>
+ </div>
+</footer>
+
+<script>
+{
+const S=c=>'https://www.cdiscount.com/f-117-'+c+'.html';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>n.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+
+const OFFERS=[
+ ['Switch 2','-20€ dès 449€ d\'achat','20SWITCH449',null,'b-431631-notre-selection-switch-2.html'],
+ ['Jouets','2 achetés, le 3e offert','2NOEL3','2026-12-16','b-432442-jouets-2-achetes-le-3eme-offert.html'],
+ ['Table de fêtes','-10% dès 19,99€ d\'achat','10NOEL','2026-12-14','b-427546-selection-table-de-fetes.html'],
+ ['Chocolats','1 acheté, le 2e à -50%','2CHOCO50','2026-12-21','b-432320-chocolats-noel.html'],
+ ['Mode','-10% dès 49€ d\'achat','10MODE49','2026-12-13','b-430787-mode-10-des-49-dachat.html'],
+ ['Bagagerie','-10€ dès 69€ d\'achat','10BAGAGE69','2026-12-13','b-431268-selection-bagagerie-10-des-69.html'],
+ ['Momcozy','-10% dès 3 produits achetés','MOM10',null,'b-432226-nos-offres-momcozy.html'],
+ ['Calendrier de l\'Avent','Une offre différente chaque jour',null,null,'corner/cadeaux-noel/noel-2025/calendrier-de-lavent/v-141233507-141233507.html']
+];
+
+const CATS=[
+ ['pem','Petit électroménager'],['gem','Gros électroménager'],['img','Image & son'],['tel','Téléphonie'],['info','Informatique'],
+ ['bri','Bricolage & climatisation'],['jar','Jardin'],['jou','Jeux & jouets'],['jv','Jeux vidéo'],['spo','Sport'],['vin','Vins & alcool'],['ani','Animalerie']
+];
+// [cat, nom, prix, ancien prix, référence Cdiscount, top ventes, éligible 10DES129, moins cher que]
+const P=[
+ ['pem','Friteuse sans huile Ninja Foodi AF200EU, 7,6 L, double cuve',99.99,0,'AAAPP19708',1,0,''],
+ ['pem','Batterie de cuisine Tefal Ingenio Emotion 13 pièces, inox (L897DS04)',99.99,0,'TEFL897DS04',1,0,''],
+ ['pem','Lisseur vapeur Saint Algue Demeliss Titanium Love, coffret premium + soin kératine',49,0,'SAI3700206739274',0,0,'Amazon.fr'],
+ ['pem','Machine expresso broyeur De\'Longhi Magnifica S ECAM22.140.B',289.99,299.99,'DEL8004399325326',0,1,''],
+ ['gem','Micro-ondes Whirlpool MWP251SB, 25 L, 900 W',89.99,0,'WHI8003437861499',1,0,''],
+ ['gem','Table de cuisson induction Oceanic 3 foyers (OCEATI3Z7B2)',89.99,0,'OCEATI3Z7B2',1,0,''],
+ ['gem','Réfrigérateur congélateur bas Continental Edison 251 L, Total No Frost, inox',289.99,299.99,'CEFC251NFIXD',0,1,''],
+ ['gem','Lave-linge hublot Continental Edison CELL12140IWP, 12 kg, 1400 trs/min',289.99,299.99,'CELL12140IWP',0,1,''],
+ ['img','Casque Bluetooth JBL Tune 530BT, jusqu\'à 76 h d\'autonomie',29.99,0,'JBL1200130029967',0,0,'Darty.com'],
+ ['img','TV LED 32" Thomson 32HF2S34, HD, Smart TV',139,149,'THO1738000893304',0,1,''],
+ ['img','Vidéoprojecteur 4K avec apps intégrées et Play Store',39.99,0,'AADCW64167',1,0,''],
+ ['img','TV LED 55" Continental Edison 4K UHD (CELED55SV2UD25B6)',289.99,299.99,'CELED55SV2UD25B6',0,1,''],
+ ['tel','Apple AirPods 5 avec boîtier de charge USB-C',129,0,'AIRPODS5',1,0,''],
+ ['tel','iPhone 15 128 Go noir, reconditionné, excellent état',414.99,0,'RCDAPPVDGPOACEXE',1,0,''],
+ ['tel','iPhone 14 128 Go Midnight, reconditionné, excellent état',305,0,'RCDAPP0038253EXE',1,0,''],
+ ['tel','Samsung Galaxy A16 5G 128 Go bleu nuit (version internationale)',155,165,'AACOS68660',0,1,''],
+ ['info','Samsung Galaxy Tab A11 8,7", Wi-Fi, 128 Go, gris',159.99,169.99,'AABRQ91714',0,1,'Amazon.fr'],
+ ['info','Tablette 10" Android 13, 16 Go RAM, 128 Go, verte',79.99,0,'NIU0759041238704',1,0,''],
+ ['info','Tablette Xiaomi Redmi Pad 2 11", 8 Go / 256 Go',195,0,'AAAWH14714',1,0,''],
+ ['info','Écran PC gamer AOC 23,8" FHD 180 Hz IPS',85.38,0,'AOC4038986143646',1,0,''],
+ ['bri','Lot de 2 étagères charge lourde 180×90×40 cm, 5 plateaux',54.99,0,'DEU4250525342109',1,0,''],
+ ['bri','Lot de 4 marteaux brise-vitre et coupe-ceinture',14.67,0,'AADFK54184',1,0,''],
+ ['bri','Radiateur convecteur mobile Oceanic 2000 W, 3 puissances',29.99,0,'OCEACV2000',1,0,''],
+ ['bri','Aspirateur eau et poussières Kärcher WD2 Plus, 1000 W',59.99,0,'KAR4054278874579',0,0,'Amazon.fr'],
+ ['jar','Table de réception pliante Terranova, 8 personnes, 180 cm',34.99,0,'ZJF180CZ',1,0,''],
+ ['jar','Projecteur de Noël magique USB pour murs et plafond',17.99,0,'AAEAO78161',1,0,''],
+ ['jar','Coffre de rangement Keter Emily 270 L, résine gris anthracite',39.99,0,'KET7290112634580',1,0,''],
+ ['jar','Guirlande lumineuse extérieure 50 m, 500 LED multicolores',26.99,0,'BLE3802293616671',1,0,''],
+ ['jou','Slime Mart, panier créatif Pizza',23.49,0,'AADWP05116',1,0,''],
+ ['jou','VTech Genius XL jumelles vidéo interactives',59.99,0,'VTE3417766186058',0,0,'Amazon.fr'],
+ ['jou','Atelier des Stylos Clementoni, coffret Kpop Demon Hunters (dès 6 ans)',17.84,0,'CLE8005125184767',1,0,''],
+ ['jou','LEGO Icons 72306, console PlayStation et manette',129.99,139.99,'LEGO72306',0,1,'Fnac.com'],
+ ['jv','Console Nintendo Switch 2, bleu clair & rouge clair',449.99,0,'NINSW2NOIREV2',0,0,'Boulanger.com'],
+ ['jv','Grand Theft Auto VI, PS5',79.99,0,'PS5GTAVISTD',1,0,''],
+ ['jv','The Legend of Zelda: Ocarina of Time, Switch 2',59.99,0,'NINNS2ZELDAOOT',1,0,''],
+ ['jv','Manette sans fil DualSense blanche, PS5 et PC',54.99,0,'PS5DSWHITEV3',0,0,'Darty.com'],
+ ['spo','Trottinette électrique pliable adulte 8,5", 500 W, autonomie 15 km',119.99,0,'AACXI86855',1,0,''],
+ ['spo','Casque vélo et trottinette Aqsacokiya, taille 54-62 cm, noir',11.48,0,'AQS1711941769928',1,0,''],
+ ['spo','Tapis de course pliable Yee Run, 1-14 km/h, inclinaison 12 %, Bluetooth',109.99,0,'AABXE14405',1,0,''],
+ ['spo','Montre GPS connectée Garmin Vivoactive 5, crème doré, bracelet beige',159.99,169.99,'GAR0753759324919',0,1,'Darty.com'],
+ ['vin','Château La Rose Côtes Rol 2016, Saint-Émilion Grand Cru, rouge',9.99,0,'ROSECOTROL16',1,0,''],
+ ['vin','Champagne R de Ruinart Brut, 75 cl',49.5,0,'RUINART',1,0,''],
+ ['vin','Champagne Nicolas Feuillatte Grande Réserve Brut, 75 cl',23.44,0,'FEUILLRESERVE',1,0,''],
+ ['vin','Domaine la Grangette Saint-Joseph 2024, AOC Côtes du Rhône, rouge bio',7.49,0,'GRANGETTE18',1,0,''],
+ ['ani','Jouet balle soucoupe volante lumineuse pour chien, 6 couleurs',15.99,0,'AADPN45930',1,0,''],
+ ['ani','Arbre à chat griffoir 145 cm, 5 plates-formes, 7 poteaux en sisal',29.99,0,'AAAYF01719',1,0,''],
+ ['ani','Balle interactive intelligente pour chien, USB, vibration et rebond',11.99,0,'AACHZ26613',1,0,''],
+ ['ani','Bac à litière Trixie Vico 40×40×56 cm, gris',12.99,0,'TRI40271',1,0,'']
+];
+
+const now=new Date();
+const endOf=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd,23,59,59)};
+const fmt=d=>{const [y,m,dd]=d.split('-');return dd+'/'+m};
+
+/* fin prévue des BR tout site : fin de semaine, à confirmer par Cdiscount */
+const brEnd=new Date(2026,11,13,23,59,59),cd=document.getElementById('cd');
+if(brEnd<now){cd.innerHTML='<b>Offre terminée</b>'}
+
+document.getElementById('coupons').innerHTML=OFFERS.map(([n,d,c,e,u])=>{
+ const over=e&&endOf(e)<now;
+ const when=over?'Offre terminée':e?'Jusqu\'au '+fmt(e)+' inclus':'Tant que l\'offre est visible sur le site';
+ return `<div class="cp${over?' over':''}"><h3>Sélection ${esc(n)}</h3><div class="deal">${esc(d)}</div>${c?`<button class="code" data-code="${esc(c)}" aria-label="Copier le code ${esc(c)}">${esc(c)} <small>Copier</small></button>`:''}<div class="when">${when}</div>${over?'':`<a class="sel" href="https://www.cdiscount.com/${esc(u)}">Voir la sélection ›</a>`}</div>`;
+}).join('');
+
+document.getElementById('nav').insertAdjacentHTML('beforeend',CATS.map(([id,n])=>`<a href="#${id}">${esc(n)}</a>`).join(''));
+
+document.getElementById('cats').innerHTML=CATS.map(([id,n])=>{
+ const items=P.filter(p=>p[0]===id);
+ return `<section class="cat band" id="${id}"><div class="wrap"><div class="ch"><h2>${esc(n)}</h2><span>${items.length} produits</span></div><div class="pgrid">`+
+ items.map(([,name,pr,old,q,top,br,m])=>{
+  const b=(top?'<span class="b t">Top ventes</span>':'')+(br&&now<brEnd?'<span class="b r">-10€ avec 10DES129</span>':'')+(m?`<span class="b m">Moins cher que ${esc(m)}</span>`:'');
+  const pct=old?`<span class="pct">-${Math.round((1-pr/old)*100)}%</span>`:'';
+  return `<article class="pc"><div class="bd">${b}</div><h3>${esc(name)}</h3><div class="pr"><span class="p">${eur(pr)}</span>${old?`<s>${eur(old)}</s>`:''}${pct}</div><a class="go" href="${S(q)}">Voir le produit ›</a></article>`;
+ }).join('')+`</div></div></section>`;
+}).join('');
+
+document.addEventListener('click',async e=>{
+ const btn=e.target.closest('.code');if(!btn)return;
+ const code=btn.dataset.code,sm=btn.querySelector('small');
+ try{await navigator.clipboard.writeText(code);sm.textContent='Copié ✓';btn.classList.add('ok')}
+ catch(err){sm.textContent='Sélectionnez : '+code}
+ setTimeout(()=>{sm.textContent='Copier';btn.classList.remove('ok')},1800);
+});
+}
+</script>
+</body>
+</html>
